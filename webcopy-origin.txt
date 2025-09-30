@@ -1,0 +1,1608 @@
+Uri: https://Design Verse Studiosmotions.com/
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\index.htm
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/css/animate.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\css\animate.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/css/app.min.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\css\app.min.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/css/fontawesome.min.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\css\fontawesome.min.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/css/intlTelInput.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\css\intlTelInput.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/css/responsive.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\css\responsive.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/css/style.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\css\style.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/fonts/fa-light-300.woff2
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\fonts\fa-light-300.woff2
+
+Content Type: font/woff2
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/fonts/fa-regular-400.woff2
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\fonts\fa-regular-400.woff2
+
+Content Type: font/woff2
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/fonts/fa-solid-900.woff2
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\fonts\fa-solid-900.woff2
+
+Content Type: font/woff2
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/fonts/fa-thin-100.woff2
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\fonts\fa-thin-100.woff2
+
+Content Type: font/woff2
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/amex_cc.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\amex_cc.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/apple-pay.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\apple-pay.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/branding-image.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\branding-image.webp
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/cta_bg_5.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\cta_bg_5.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/digital-marketing.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\digital-marketing.webp
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/inner-background.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\inner-background.webp
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/mobile.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\mobile.webp
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/pricebg1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\pricebg1.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/processbg2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\processbg2.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/process_icon_bg.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\process_icon_bg.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/service_bg_1.svg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\service_bg_1.svg
+
+Content Type: image/svg+xml
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/bg/web-development.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\bg\web-development.webp
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/cards.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\cards.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/diners.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\diners.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/discover.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\discover.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/favicon.png?234234
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\favicon.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/flags.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\flags.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/hero/banner-2.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\hero\banner-2.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/process_2_1.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\process_2_1.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/process_2_2.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\process_2_2.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/process_2_3.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\process_2_3.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/service_1_1.svg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\service_1_1.svg
+
+Content Type: image/svg+xml
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/service_1_2.svg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\service_1_2.svg
+
+Content Type: image/svg+xml
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/service_1_3.svg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\service_1_3.svg
+
+Content Type: image/svg+xml
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/icon/service_1_4.svg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\icon\service_1_4.svg
+
+Content Type: image/svg+xml
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/jcb.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\jcb.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/mastercard-logo.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\mastercard-logo.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/3.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\3.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/5.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\5.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/6.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\6.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/7.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\7.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/9.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\9.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/branding-service.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\branding-service.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/contact1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\contact1.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/home-icon.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\home-icon.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/home-service.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\home-service.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/maintenance-service.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\maintenance-service.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/mobile-application-service.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\mobile-application-service.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/web-application-service.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\web-application-service.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/normal/webdesign.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\normal\webdesign.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/1.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\1.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/10.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\10.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/11.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\11.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/12.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\12.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\2.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\3.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/4.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\4.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\5.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/6.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\6.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\7.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/8.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\8.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/9.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\9.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-1.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-2.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-3.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-4.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-4.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-5.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-6.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-7.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-8.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-8.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/branding-9.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\branding-9.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-2.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-3.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-4.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-4.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-5.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-6.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-7.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-8.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-8.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce-9.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce-9.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/e-commerce.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\e-commerce.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store1.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store2.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store3.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store4.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store4.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store5.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store6.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store7.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store8.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store8.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/E-store_9.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\E-store_9.webp
+
+Content Type: image/webpthank-you.php
+thank-you.php
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness1.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness2.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness3.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness4.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness4.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness5.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness6.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/fitness7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\fitness7.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food1.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food2.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food3.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food4.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food4.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food5.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food6.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food7.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/food8.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\food8.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech1.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech2.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech3.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech4.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech4.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech5.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech6.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech7.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/tech8.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\tech8.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport1.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport1.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport2.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport2.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport3.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport3.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport4.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport4.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport5.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport5.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport6.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport6.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport7.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport7.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/transport8.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\transport8.webp
+
+Content Type: image/webp
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-1.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-1.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-10.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-10.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-11.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-11.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-12.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-12.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-2.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-2.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-3.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-3.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-4.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-4.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-5.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-5.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-6.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-6.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-7.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-7.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-8.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-8.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/portfolio/v-9.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\portfolio\v-9.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/shape/check.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\shape\check.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/shape/count-after.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\shape\count-after.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/shape/subtitle.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\shape\subtitle.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/shape/title_shape_1.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\shape\title_shape_1.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_1.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_1.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_2.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_2.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_3.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_3.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_4.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_4.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_thumb_1.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_thumb_1.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_thumb_2.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_thumb_2.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_thumb_3.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_thumb_3.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/testimonial/testi_grid_thumb_4.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\testimonial\testi_grid_thumb_4.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/img/visa_cc.jpg
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\img\visa_cc.jpg
+
+Content Type: image/jpeg
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/app.min.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\app.min.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/custom.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\custom.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/intlTelInput-jquery.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\intlTelInput-jquery.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/intlTelInput.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\intlTelInput.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/jquery-3.6.0.min.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\jquery-3.6.0.min.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/jquery.payformcss.min.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\jquery.payformcss.min.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/jquery.visible.min.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\jquery.visible.min.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/main.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\main.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/script_cc.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\script_cc.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/js/wow.min.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\js\wow.min.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/assets/logo.webp
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\assets\logo.webp
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/branding
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\branding
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/browser-bar.png?1376755637
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\browser-bar.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-icon-browser.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-icon-browser.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-icon-cloud.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-icon-cloud.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-icon-error.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-icon-error.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-icon-horizontal-arrow.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-icon-horizontal-arrow.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-icon-ok.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-icon-ok.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-icon-server.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-icon-server.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-no-screenshot-error.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-no-screenshot-error.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/cf-no-screenshot-warn.png
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\cf-no-screenshot-warn.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/images/icon-exclamation.png?1376755637
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\images\icon-exclamation.png
+
+Content Type: image/png
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/l/email-protection
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\l\email-protection.html
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\scripts\5c5dd728\cloudflare-static\email-decode.min.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/cdn-cgi/styles/cf.errors.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\cdn-cgi\styles\cf.errors.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/combo-packages.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\combo-packages.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/custom-website-design-development.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\custom-website-design-development.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/ecommerce-website-development.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\ecommerce-website-development.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/index.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\index.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/logo-design.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\logo-design.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/mobile-application-developmen
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\mobile-application-developmen
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/npm/%40fancyapps/ui%404.0/dist/fancybox.css
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\npm\@fancyapps\ui@4.0\dist\fancybox.css
+
+Content Type: text/css
+
+
+
+Uri: https://Design Verse Studiosmotions.com/npm/%40fancyapps/ui%404.0/dist/fancybox.umd.js
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\npm\@fancyapps\ui@4.0\dist\fancybox.umd.js
+
+Content Type: application/javascript
+
+
+
+Uri: https://Design Verse Studiosmotions.com/thank-you.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\thank-you.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/packages.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\packages.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/portfolio.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\portfolio.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/privacy-policy.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\privacy-policy.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/terms.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\terms.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/video-animation.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\video-animation.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/web-application-development.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\web-application-development.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/website-maintenance.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\website-maintenance.php
+
+Content Type: text/html
+
+
+
+Uri: https://Design Verse Studiosmotions.com/wordpress-services.php
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\wordpress-services.php
+
+Content Type: text/html
+
+
+
+Uri: https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&family=Radio+Canada:wght@300;400;500;600;700&display=swap
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\css2
+
+Content Type: text/css
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiByp8kv8JHgFVrLCz7V1s.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiByp8kv8JHgFVrLCz7V1s.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiByp8kv8JHgFVrLDz8V1s.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiByp8kv8JHgFVrLDz8V1s.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiByp8kv8JHgFVrLEj6V1s.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiByp8kv8JHgFVrLEj6V1s.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiByp8kv8JHgFVrLFj_V1s.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiByp8kv8JHgFVrLFj_V1s.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiByp8kv8JHgFVrLGT9V1s.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiByp8kv8JHgFVrLGT9V1s.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiEyp8kv8JHgFVrFJA.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiEyp8kv8JHgFVrFJA.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/poppins/v21/pxiGyp8kv8JHgFVrLPTedw.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\poppins\v21\pxiGyp8kv8JHgFVrLPTedw.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/radiocanada/v21/XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nESkQPI.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\radiocanada\v21\XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nESkQPI.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/radiocanada/v21/XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nF-kQPI.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\radiocanada\v21\XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nF-kQPI.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/radiocanada/v21/XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nFMkQPI.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\radiocanada\v21\XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nFMkQPI.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/radiocanada/v21/XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nGrlgPI.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\radiocanada\v21\XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nGrlgPI.ttf
+
+Content Type: font/ttf
+
+
+
+Uri: https://fonts.gstatic.com/s/radiocanada/v21/XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nGSlgPI.ttf
+
+File Name: C:\Downloaded Web Sites\Design Verse Studiosmotions.com\s\radiocanada\v21\XRX13ISXn0dBMcibU6jlAqr3ejLv5OLZYiYXik6db2P4jxxlsls-0nGSlgPI.ttf
+
+Content Type: font/ttf
+
+
+

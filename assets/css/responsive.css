@@ -1,0 +1,427 @@
+@media only screen and (max-width: 1400px) {
+
+}
+
+
+
+@media only screen and (max-width: 1200px) {
+
+}
+
+
+@media only screen and (max-width: 992px) {
+
+.outer-box{
+	display: none;
+}
+
+.head-form{
+	width: 100%;
+}
+.address-fot{
+	padding-left: 0px;
+}
+
+.service-grid_icon{
+	    left: -4px;
+}
+
+.sub-title{
+	margin-bottom: 35px;
+}
+
+.hero-style4 .hero-subtitle{
+	font-size: 18px;
+}
+
+
+
+.price-card_title{
+	font-size: 25px;
+}
+
+
+
+
+
+.cta-sec .as-btn.style2{
+	margin: 0 auto;
+    display: table;
+
+}
+
+.who-we-are .img-box6{
+	display: none;
+}
+
+.contact-sec .contact-img{
+	display: none;
+}
+
+}
+
+@media only screen and (max-width: 768px) {
+
+.sticky-header{
+	display: none;
+}
+
+.floatbutton{
+	display: none;
+}
+
+.my-custom-packages-tab{
+	border-radius: 0px;
+}
+	.my-custom-packages-tab .nav {
+    display: inline-flex;
+    justify-content: center;
+}
+
+.my-custom-packages-tab .nav-link{
+	   padding: 13px 16px;
+    font-size: 15px;
+}
+
+.extra-custom-packages .nav-link{
+	font-size: 15px;
+}
+
+.step2.step2.step2-new{
+	    margin-top: 135px;
+}
+
+.privacy-policy{
+	margin-top: 210px;
+}
+
+.inner-hero-content h1{
+	font-size: 40px;
+}
+
+.head-form{
+	width: 100%;
+}
+
+.inner-pages-form .as-btn{
+	width: 100%;
+}
+
+.form-head h2{
+	font-size: 20px;
+}
+
+.inner-banner-sec{
+	    padding: 130px 0 40px;
+	    margin-bottom: 80px;
+}
+
+.as-menu-wrapper .as-menu-toggle{
+	    background-color: #ff9120;
+}
+
+.as-menu-wrapper .as-menu-area{
+	border-right: 3px solid #ff9120;
+}
+
+
+.address-fot{
+	padding-left: 0px;
+}
+
+
+
+.slider-image{
+	display: none;
+}
+
+.service-grid_icon{
+	    left: -4px;
+}
+
+.sub-title{
+	margin-bottom: 35px;
+}
+
+.hero-style4 .hero-subtitle{
+	font-size: 18px;
+}
+
+.hero-style4 .hero-title{
+	font-size: 40px;
+}
+
+.sec-title{
+	font-size: 40px;
+}
+
+.tab-menu1 button{
+	font-size: 15px;
+	padding: 18px 20px;
+}
+
+.price-card .name-shape{
+	width: 340px;
+}
+
+.price-card_title{
+	font-size: 20px;
+}
+
+.price-card_price{
+	font-size: 40px;
+}
+
+.actions a span small{
+	    font-size: 12px;
+}
+
+.cta-sec .sec-title{
+	text-align: center;
+}
+
+.cta-sec p{
+	text-align: center;
+}
+
+.call-btn{
+	justify-content: center;
+}
+
+.cta-sec .as-btn.style2{
+	margin: 0 auto;
+    display: table;
+
+}
+
+.who-we-are .img-box6{
+	display: none;
+}
+
+.contact-sec .contact-img{
+	display: none;
+}
+
+}
+
+
+@media (min-width:320px) and (max-width:767px) {
+.hero-nav{
+	display: none;
+}
+
+.hero-style4 .hero-subtitle{
+
+font-size: 15px;
+}
+
+.hero-style4 .hero-title{
+	font-size: 30px;
+}
+
+.hero-style4{
+	padding: 200px 0 70px 0;
+}
+
+.hero-style4 .as-btn{
+	font-size: 13px;
+}
+
+.clients-sec{
+	margin-top: 100px;
+    margin-bottom: 80px;
+}
+
+.sec-title{
+	font-size: 23px;
+}
+.title-area.text-center.text-lg-start p {
+    width: 85%;
+    font-size: 14px;
+    margin: auto;
+}
+	.trustpilot {
+    width: 170px;
+}
+	.project-sec2 {
+    position: relative;
+    margin-top: 0px;
+}
+.service-grid_icon{
+	    left: 7px;
+	    top: -3%;
+}
+
+.tab-menu1{
+	border-radius: 0px;
+
+}
+
+.tab-menu1 button{
+	    padding: 18px 10px;
+}
+
+.price-card_price .currency{
+	right: inherit;
+}
+
+.actions{
+	    padding-left: 20px;
+}
+
+.actions .col-md-6.col-xs-6{
+	padding: 0;
+	width: 50%;
+}
+
+.price-card {
+    padding: 0 30px 20px 30px;
+}
+
+.cta-sec p{
+	font-size: 15px;
+}
+.inner-cta{
+	margin-top:0px;
+}
+.cta-sec{
+	    padding: 50px 0;
+}
+
+.who-we-are .space{
+	padding-top: 50px;
+	padding-bottom: 50px;
+}
+
+
+
+.process-sec.bg-smoke2.space{
+	padding-top: 50px;
+	padding-bottom: 50px;
+
+}
+
+.space.bg-smoke2{
+	padding-top: 50px;
+	padding-bottom: 50px;
+}
+
+.contact-sec{
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+
+.address-fot{
+	padding-left: 0px;
+}
+
+.inner-hero-content h1{
+	font-size: 30px;
+}
+	.inner-hero-content p{
+	font-size: 14px;
+	line-height: 21px;
+	text-align: justify;
+}
+
+.head-form{
+	margin-top: 50px;
+}
+
+.inner-space.p-80
+{
+	margin-top: 0px;
+} 
+
+.who-we-are .inner-space{
+	margin-top: 40px;
+}
+
+.quote-form{
+	padding: 30px;
+}
+
+.step2.step2.step2-new{
+	margin-top: 10px;
+}
+
+.custom-portfolio-tab ul {
+    display: inline-flex;
+    gap: 22px;
+    position: relative;
+    justify-content: center;
+}
+
+.title-shape1 {
+    height: 315px;
+}
+
+.sticky-header{
+	display: none;
+}
+
+.who-we-are .sec-title {
+    font-size: 30px;
+}
+.as-header .as-btn{
+	display: none;
+}
+.home-banner .theme-h2{
+	text-align: center;
+	font-size: 30px;
+}
+.home-banner .theme-p{
+	text-align: center;
+}
+.home-banner .theme-ul li{text-align: start;padding: 7px 0px 7px 69px;} 
+.header-layout4 .header-logo {
+	/* opacity: 0; */
+	padding-top: 0;
+	position: absolute;
+	padding-bottom: 0px;
+	/* display: none; */
+	top: 21px;
+	left: -47px;
+}
+.btn-wrapper {
+    justify-content: center;
+}
+.home-banner .form-banner{
+	margin-top: 70px;
+}
+.as-header .main-menu > ul {
+	position: fixed;
+	top: 0;
+	background-color: #ff9120;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 80px;
+	transform: translateX(-100%);
+	transition: 0.5s ease-in-out;
+  }
+  .as-header .main-menu ul.mobile-open{
+	transform: translateX(0);
+  }
+  .as-header .main-menu ul .close-btn{
+	background-color: transparent;
+	border: none;
+	color: #fff;
+	background-color: red;
+	height: 50px;
+	width: 50px;
+	/* border-radius: 50%; */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	right: 15px;
+	top: 15px;
+  }
+  .close-btn{
+	display: block!important;
+	}
+}

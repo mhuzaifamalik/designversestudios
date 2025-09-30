@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://designversestudios.com/sitemap.xml
+
+# Crawlers Setup
+Disallow: /*?dir=*
+Disallow: /*.php$
+Disallow: /*?pkg=*
+Disallow: /thank-you
+Disallow: /index
